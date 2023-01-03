@@ -1,4 +1,4 @@
-**RightLib – elektronické zpřístupnění chráněných publikací**
+## **RightLib – elektronické zpřístupnění chráněných publikací**
 
 Identifikační kód projektu: `DG18P02OVV002`
 
