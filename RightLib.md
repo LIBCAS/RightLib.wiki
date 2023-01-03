@@ -16,3 +16,5 @@ Více informací včetně dokumentace je k dispozici na https://github.com/ceska
 
 
 Česká digitální knihovna - RightLib je hlavním aplikovaným výstupem výzkumného projektu s názvem „RightLib – elektronické zpřístupnění chráněných publikací “, identifikační kód projektu: DG18P02OVV002, financovaného z programu NAKI Ministerstva kultury ČR v letech 2018-2022.
+
+Projekt RightLib je řešen Knihovnou AV ČR, v. v. i., Moravskou zemskou knihovnou v Brně a Národní knihovnou České republiky.
