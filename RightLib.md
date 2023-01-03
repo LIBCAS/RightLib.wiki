@@ -2,6 +2,9 @@
 
 Identifikační kód projektu: `DG18P02OVV002`
 
+Projekt RightLib je řešen Knihovnou AV ČR, v. v. i., Moravskou zemskou knihovnou v Brně a Národní knihovnou České republiky.
+Hlavní koordinátorem vývoje je Ing. Martin Lhoták, lhotak@knav.cz.
+
 Hlavním cílem projektu je vytvoření funkčního poloprovozu ošetřujícího zpřístupnění chráněných dokumentů na základě různých parametrů s názvem RightLib, který bude propojen s Českou digitální knihovnou - národním agregátorem digitálních knihoven.
 
 [Poloprovoz Česká digitální knihovna - RightLib ](https://czechdigitallibrary.cz/)
@@ -17,4 +20,4 @@ Více informací včetně dokumentace je k dispozici na https://github.com/ceska
 
 **Česká digitální knihovna - RightLib je hlavním aplikovaným výstupem výzkumného projektu s názvem „RightLib – elektronické zpřístupnění chráněných publikací “, identifikační kód projektu: DG18P02OVV002, financovaného z programu NAKI Ministerstva kultury ČR v letech 2018-2022.**
 
-Projekt RightLib je řešen Knihovnou AV ČR, v. v. i., Moravskou zemskou knihovnou v Brně a Národní knihovnou České republiky.
+
